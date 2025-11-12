@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Aniversário!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #f0f0f5, #e6e6ff, #f0f0f5);
+      color: #333;
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+
+    h1, h2, h3 { font-weight: 700; }
+    p { line-height: 1.6; margin-bottom: 1rem; }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      background: linear-gradient(to right,#2c80b4,#3498db);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p { font-size: 1.1rem; color: #555; }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      margin: 4rem 0;
+      padding: 2rem 0;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(to bottom, #2c80b4, #3498db);
+      opacity: 0.2;
+    }
+
+    .timeline-item {
+      position: relative;
+      width: 50%;
+      padding: 2rem;
+    }
+
+    .timeline-item:nth-child(odd) { left: 0; text-align: right; }
+    .timeline-item:nth-child(even) { left: 50%; text-align: left; }
+
+    .timeline-item img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 1rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .timeline-content {
+      display: inline-block;
+      max-width: 400px;
+      vertical-align: middle;
+    }
+
+    .timeline-item:nth-child(odd) .timeline-content { margin-right: 2rem; }
+    .timeline-item:nth-child(even) .timeline-content { margin-left: 2rem; }
+
+    .timeline-item h3 { margin-bottom: 0.5rem; font-size: 1.4rem; color: #2c80b4; }
+    .timeline-item span { font-weight: 600; color: #3498db; }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .timeline::before { display: none; }
+
+      .timeline-item {
+        width: 100%;
+        padding: 1.5rem 1rem;
+        text-align: center !important;
+        left: 0 !important;
+      }
+
+      .timeline-item img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 1rem;
+      }
+
+      .timeline-content {
+        margin: 0 !important;
+        display: block;
+        text-align: center;
+      }
+
+      .timeline-item h3 { font-size: 1.2rem; }
+      .timeline-item p { font-size: 1rem; }
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: rgba(255,255,255,0.6);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(0,0,0,0.05);
+    }
+
+    footer h2 {
+      font-size: 2rem;
+      background: linear-gradient(to right,#2c80b4,#3498db);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    footer p {
+      max-width: 700px;
+      margin: 0.5rem auto;
+      font-size: 1rem;
+      color: #444;
+    }
+
+    @media (max-width: 500px) {
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      footer h2 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Feliz Aniversário!</h1>
+      <p><b><i>13 de Novembro de 2025</i></b></p>
+      <p><b><i>Celebrando o dia de uma pessoa especial que ilumina nossas vidas com amor, alegria e carinho todos os dias </i></b></p>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline">
+      <!-- 👇 Aqui estão todos os seus blocos originais -->
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Onde Tudo Começou</h3>
+          <p>O início de uma linda jornada, repleta de sonhos e momentos que se tornaram inesquecíveis.</p>
+          <span>O Início</span>
+        </div>
+        <img src="https://scontent-gru1-2.xx.fbcdn.net/v/t1.15752-9/574670301_908859751799679_4033416736020750911_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=0024fc&_nc_ohc=tkCronR5MwEQ7kNvwGYk64a&_nc_oc=Adnl3PCxB-DvJzvCcHNjOlmEzGHovjLVRJSsTaTOl13j04TYu8f_Ki4QR0YCJYvvFo50S2zVlnzZ1k-QhGMjs0VG&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&oh=03_Q7cD3wHPR9zh2-Z6GlLlOCgZ7onNwLoGzD70Hz7wkE5z3yqQng&oe=693B9305" alt="Onde Tudo Começou">
+      </div>
+
+      <div class="timeline-item">
+        <img src="https://scontent-gru1-2.xx.fbcdn.net/v/t1.15752-9/554000621_1833327017277745_8692716912597120881_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=0024fc&_nc_ohc=ybHdsBm_IKYQ7kNvwGhmBlv&_nc_oc=AdlWdBwmddmvsTZNmE7jIiCzwEsHHR0-vg7ceIjkhNudVQiIWMvoEhx-X7MtpGo7D7HuB-CI3yZWW63NBZtCD2aT&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&oh=03_Q7cD3wFnULtiW8fnhJkQKWVhWPmKBXuvvMHti9jv1RjEAk5bKg&oe=693B8789" alt="Momentos de Alegria">
+        <div class="timeline-content">
+          <h3>Momentos de Alegria</h3>
+          <p>Cada sorriso compartilhado é uma lembrança que aquece o coração e traz leveza à alma.</p>
+          <span>Amor e Riso</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <img src="https://scontent-gru2-2.xx.fbcdn.net/v/t1.15752-9/567103488_1162125102134557_6739830228250518167_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&ccb=1-7&_nc_sid=0024fc&_nc_ohc=1wnWYq8rM_oQ7kNvwH0_-IU&_nc_oc=Adnyx8jYakqvqTf9oc-T8chz6vdOh7xdzbwbFBx9IJ9J9o6hZUeasg5yT9QSaIki9mQSigyjHgWdGNpDUkZBSQAs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&oh=03_Q7cD3wFuSaSRZA7j8fCyCMBi1MF1SB9x3X5-Fx_PLVJJmBULNA&oe=693B8447" alt="Conquistas">
+        <div class="timeline-content">
+          <h3>Conquistas e Orgulho</h3>
+          <p>Ao longo do caminho, tantas vitórias, aprendizados e motivos para se orgulhar.</p>
+          <span>Determinação</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Seu Sorriso Ilumina</h3>
+          <p>O brilho do seu sorriso transforma qualquer dia comum em um dia especial.</p>
+          <span>Nossa Luz</span>
+        </div>
+        <img src="https://scontent-gru1-1.xx.fbcdn.net/v/t1.15752-9/575507421_1204691338376781_2256058545666828473_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=101&ccb=1-7&_nc_sid=0024fc&_nc_ohc=4Q3axuC8j6cQ7kNvwGvc_lF&_nc_oc=AdkF1M-YCRpYqGPR40L6lXzjWdgSTmk7atTjT44Z1-kuZqBDc0Nw5BRCNrCgVgjx7vCWC7Ar7h_Y01994vjSa-XU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&oh=03_Q7cD3wG-w6DmfTgYdX_2bV7XHSvpvbYXIRT6d5Z4HRzmOTjeZg&oe=693BA8D9" alt="Família">
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Memórias Eternas</h3>
+          <p>Momentos que guardamos com carinho, lembranças que fazem a vida valer a pena.</p>
+          <span>Lembranças</span>
+        </div>
+        <img src="https://scontent-gru2-2.xx.fbcdn.net/v/t1.15752-9/574732121_818501347553419_6276317012962001272_n.png?stp=dst-png_s640x640&_nc_cat=102&ccb=1-7&_nc_sid=0024fc&_nc_ohc=ItaHIoMIp-gQ7kNvwFOGEU9&_nc_oc=Adkhq4IXrXr-qIkNNFhAhqutdBuUjT9GXpfCQHutYXfQMGc6YnwxgO72K0gWNKCJdX0A_NfnBJ92CpHDMLfniNin&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&oh=03_Q7cD3wFqYlTUITtCS996eh0gPSHrDxUFgYmr0HFd7jWnGXtL4A&oe=693B93C7" alt="Família">
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Abraços Que Curam</h3>
+          <p>O seu abraço é o melhor refúgio — cheio de amor, segurança e afeto verdadeiro.</p>
+          <span>Carinho</span>
+        </div>
+        <img src="https://scontent-gru2-1.xx.fbcdn.net/v/t1.15752-9/574889959_1344902253164820_4738573259070744944_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=0024fc&_nc_ohc=gPLTYDtfAYIQ7kNvwH6Yf4G&_nc_oc=Adku1_XjhvK44Tz1HNoMk0Tqo1M-Eo1Lr-neWBVtRfEVWQH7QC6glrtL7Wht702YLmBnUMG49JZNuCfGu8R4tZsh&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&oh=03_Q7cD3wF5XenGlFXcWT3-Lvmvg8-F5HYqsinoVWy7R5GSIZtCEg&oe=693BACEF" alt="Família">
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Primeiro Encontro Especial</h3>
+          <p>O dia em que percebi que ganhei mais do que uma sogra — ganhei uma segunda mãe.</p>
+          <span>Gratidão</span>
+        </div>
+        <img src="https://scontent-gru2-1.xx.fbcdn.net/v/t1.15752-9/553812766_772123595864328_8396801442685395750_n.jpg?stp=dst-jpg_p480x480_tt6&_nc_cat=109&ccb=1-7&_nc_sid=0024fc&_nc_ohc=4ABhdBBhl-cQ7kNvwG67avu&_nc_oc=AdmBMS9BD7ec_IO0cYWxJY-kO9d4GUH5m7ATUjmNoxu3yNTsBE_l4FTkxkxGgTX42a3M54fbN0brOwPYMVkfVpCA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&oh=03_Q7cD3wE757UOJ4LViqFhbZstm6nm7ODXScAvmTclgpn0sjh6ag&oe=693BA69C" alt="Família">
+      </div>
+      
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Momentos Especiais</h3>
+          <p>Cada instante ao seu lado se transforma em uma lembrança doce e cheia de amor.</p>
+          <span>Essência</span>
+        </div>
+        <img src="https://scontent-gru2-2.xx.fbcdn.net/v/t1.15752-9/575248558_816771377727038_876239198253564503_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=0024fc&_nc_ohc=VrcqGaJOK3QQ7kNvwEph4ju&_nc_oc=AdmTBYLoZajNCkVC5ADQz0M_jYTur373m9QkmWbYAEMz5DQJjDEA7GEd4O-OfAyqkLVgtk4TWN-YippRzwGb2zt2&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&oh=03_Q7cD3wGXAnXhcnj3eHKmnfNBwu2ft_QFO2fHhYc4VEaAQ9SjPA&oe=693B9B32" alt="Família">
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Laços Que Nunca Quebram</h3>
+          <p>O tempo passa, mas o carinho e o respeito permanecem cada vez mais fortes.</p>
+          <span>Conexão</span>
+        </div>
+        <img src="https://scontent-gru1-2.xx.fbcdn.net/v/t1.15752-9/576674339_1306110437932154_5466446706107704260_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=0024fc&_nc_ohc=71ogj2fkXXYQ7kNvwHNSyaC&_nc_oc=AdlkD_VHRjxUqi0huKChBawCLbjGhLspv64PkzH2j2WhHUG_6LGroOdT8muhPxi5LMC7IoiM_V8eF1rzVXf4lNcc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&oh=03_Q7cD3wHxjt1OVVd-JECETkRCrWtFAOha9ok45gf58PR-t4HEsA&oe=693B9D99" alt="Família">
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Amor e Carinho </h3>
+          <p>Entre abraços simples e sorrisos sinceros, a gente descobre o verdadeiro significado de amor e conforto.</p>
+          <span>Conforto</span>
+        </div>
+        <img src="https://scontent-gru2-1.cdninstagram.com/v/t1.15752-9/575439175_848235474451537_6817972287314430894_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=0024fc&_nc_ohc=kM8iZejaWQ8Q7kNvwE678pJ&_nc_oc=AdlSY1g9DPfek_LiaAm52ecelg_YTVj7-GCxo-2tqlhNbQPxSWqDwsqIZDtSL-MjQN0Vy3vd0ohHoVqKPUd6SbdJ&_nc_zt=23&_nc_ht=scontent-gru2-1.cdninstagram.com&oh=03_Q7cD3wFnTxkiIJ7FboDkR0BosWNbcfkoMk2keBrw025iBV89lQ&oe=693B8145" alt="Realizado">
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <h3>Família Querida</h3>
+          <p>Juntos, formamos um laço eterno de amor e companheirismo, que é o maior presente da vida.</p>
+          <span>Família</span>
+        </div>
+        <img src="https://scontent-gru2-1.xx.fbcdn.net/v/t1.15752-9/574632142_2213446329140713_2032550739811204878_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=0024fc&_nc_ohc=K7-s4lbRsMUQ7kNvwHdT8mb&_nc_oc=Adme_UvX6LbrjFUXwZWoTFpoKidEWsWD5zELV-SXSZ76Amfz21vyBdR-UrkDSCKaImwTIOJniuAwubl1K45UBlKv&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&oh=03_Q7cD3wG80Atd3vzM8KcZ5he1XJueuh4X_KLCR4OgA7H9I0CV1Q&oe=693BA2A0" alt="Família">
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+     <h2><b><i>Com Todo Nosso Amor</i></b></h2>
+<p><b><i>Oi sogra ❤️</i></b></p>
+<p><b><i>Feliz aniversário! Quero agradecer por todo carinho, apoio e por ser essa pessoa incrível que considero uma segunda mãe.</i></b></p>
+<p><b><i>Espero que seu dia seja repleto de alegria, amor e momentos inesquecíveis! Te amamos muito! 💕</i></b></p>
+<p><b><i>Desejo muita paz, luz e coisas boas na sua vida! ❤️</i></b></p>
+<p><b><i>Sei que as coisas estão difíceis e espero que tudo volte a ficar bem novamente.</i></b></p>
+<p><b><i>Até isso acontecer, saiba que tem pessoas do seu lado que te amam e estão aqui pra fazer as coisas serem mais leves.</i></b></p>
+<p><b><i>Desculpa pelos meus momentos de estresse às vezes, e que hoje seja um dia só de felicidade. Obrigado por ter me acolhido e ter feito eu me sentir parte da família desde o começo. Eu te amo muito! 💖</i></b></p>
+
+    </footer>
+  </div>
+
+</body>
+</html>
